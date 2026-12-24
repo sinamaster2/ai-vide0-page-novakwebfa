@@ -1,0 +1,215 @@
+{
+  "page": "novakweb.fa",
+  "generated": "2026-12-24",
+  "topic": "تست هوش مصنوعی (محتوای نمونه — نام مدل‌ها و نمره‌ها فقط برای بررسی طراحی است)",
+  "fonts": {
+    "display": "Edameh",
+    "text": "IRANSansX"
+  },
+  "render_command": "npx remotion still src/index.ts <composition-id> <out.png>",
+  "styles": [
+    {
+      "n": 1,
+      "id": "style1-voxel-mascot",
+      "name_fa": "کاراکتر سه‌بعدی پیکسلی (مسکات نوا)",
+      "name_en": "3D Pixel / Voxel Mascot",
+      "component": "template/src/styles/Style1Voxel.tsx",
+      "inspired_by": "167534b5262c774973a8c20d0c1b19f7.jpg",
+      "best_for": "کاور سری‌های آموزشی و تست ابزار، اسلایدهای آموزشی دوستانه، نتیجه‌ی مقایسه‌ها",
+      "composition_cover": "style1-cover",
+      "composition_slide": "style1-slide"
+    },
+    {
+      "n": 2,
+      "id": "style2-editorial-grid",
+      "name_fa": "مینیمالِ ادیتوریال و گرید",
+      "name_en": "Editorial Minimal Grid",
+      "component": "template/src/styles/Style2Editorial.tsx",
+      "inspired_by": "24906c4bda323360ee389e4cacd41798.jpg",
+      "best_for": "معرفی سایت/ابزار با اسکرین‌شات، لیست منابع، اسلایدهای ذخیره‌کردنی",
+      "composition_cover": "style2-cover",
+      "composition_slide": "style2-slide"
+    },
+    {
+      "n": 3,
+      "id": "style3-gradient-phone-steps",
+      "name_fa": "گرادیانت بولد + موکاپ موبایل + کارت‌های مرحله‌ای",
+      "name_en": "Bold Gradient + Phone Mockup + Step Cards",
+      "component": "template/src/styles/Style3Gradient.tsx",
+      "inspired_by": "0635674b2f662cd71f37f2c3cec3dff8.jpg",
+      "best_for": "آموزش گام‌به‌گام اپ و ابزار، «طریقه استفاده»، آموزش کسب درآمد",
+      "composition_cover": "style3-cover",
+      "composition_slide": "style3-slide"
+    },
+    {
+      "n": 4,
+      "id": "style4-bold-typo-3d",
+      "name_fa": "تایپوگرافی بولد و کادر هایلایت سه‌بعدی",
+      "name_en": "Bold Typography + 3D Highlight Box",
+      "component": "template/src/styles/Style4Bold.tsx",
+      "inspired_by": [
+        "0049c309b8351ddbc2e691100582898c.jpg",
+        "2280d3b2cb857b29caa987ea8bd9246e.jpg"
+      ],
+      "best_for": "هوک خبری و فوری، عدد و آمار شوکه‌کننده، اعلام نتیجه‌ی برنده",
+      "composition_cover": "style4-cover",
+      "composition_slide": "style4-slide"
+    },
+    {
+      "n": 5,
+      "id": "style5-duo-mockups-stand",
+      "name_fa": "دو موکاپ کلین روی استند",
+      "name_en": "Dual Clean Mockups on Stand",
+      "component": "template/src/styles/Style5Duo.tsx",
+      "inspired_by": "266f2a9f0bd0f4b13a77e7ee63b395c9.jpg",
+      "best_for": "مقایسه‌ی دو ابزار، قبل و بعد، دو نسخه‌ی یک پرامپت",
+      "composition_cover": "style5-cover",
+      "composition_slide": "style5-slide"
+    },
+    {
+      "n": 6,
+      "id": "style6-prompt-box",
+      "name_fa": "باکس پرامپت و کد آماده اسکرین‌شات",
+      "name_en": "Screenshot-ready Prompt / Code Box",
+      "component": "template/src/styles/Style6Prompt.tsx",
+      "inspired_by": "SKILL.md: tutorial slides (سیوخور)",
+      "best_for": "اسلایدهای آموزشی سیوخور، پرامپت کامل آماده، کد و دستور قابل کپی",
+      "composition_cover": "style6-cover",
+      "composition_slide": "style6-slide"
+    }
+  ],
+  "files": [
+    {
+      "style": 1,
+      "style_id": "style1-voxel-mascot",
+      "name_fa": "کاراکتر سه‌بعدی پیکسلی (مسکات نوا)",
+      "name_en": "3D Pixel / Voxel Mascot",
+      "type": "cover",
+      "composition": "style1-cover",
+      "file": "output/style-samples/style1-voxel-mascot/cover.png",
+      "size": "1080x1350",
+      "bytes": 1109555
+    },
+    {
+      "style": 1,
+      "style_id": "style1-voxel-mascot",
+      "name_fa": "کاراکتر سه‌بعدی پیکسلی (مسکات نوا)",
+      "name_en": "3D Pixel / Voxel Mascot",
+      "type": "slide",
+      "composition": "style1-slide",
+      "file": "output/style-samples/style1-voxel-mascot/slide.png",
+      "size": "1080x1350",
+      "bytes": 861283
+    },
+    {
+      "style": 2,
+      "style_id": "style2-editorial-grid",
+      "name_fa": "مینیمالِ ادیتوریال و گرید",
+      "name_en": "Editorial Minimal Grid",
+      "type": "cover",
+      "composition": "style2-cover",
+      "file": "output/style-samples/style2-editorial-grid/cover.png",
+      "size": "1080x1350",
+      "bytes": 194141
+    },
+    {
+      "style": 2,
+      "style_id": "style2-editorial-grid",
+      "name_fa": "مینیمالِ ادیتوریال و گرید",
+      "name_en": "Editorial Minimal Grid",
+      "type": "slide",
+      "composition": "style2-slide",
+      "file": "output/style-samples/style2-editorial-grid/slide.png",
+      "size": "1080x1350",
+      "bytes": 182010
+    },
+    {
+      "style": 3,
+      "style_id": "style3-gradient-phone-steps",
+      "name_fa": "گرادیانت بولد + موکاپ موبایل + کارت‌های مرحله‌ای",
+      "name_en": "Bold Gradient + Phone Mockup + Step Cards",
+      "type": "cover",
+      "composition": "style3-cover",
+      "file": "output/style-samples/style3-gradient-phone-steps/cover.png",
+      "size": "1080x1350",
+      "bytes": 1092089
+    },
+    {
+      "style": 3,
+      "style_id": "style3-gradient-phone-steps",
+      "name_fa": "گرادیانت بولد + موکاپ موبایل + کارت‌های مرحله‌ای",
+      "name_en": "Bold Gradient + Phone Mockup + Step Cards",
+      "type": "slide",
+      "composition": "style3-slide",
+      "file": "output/style-samples/style3-gradient-phone-steps/slide.png",
+      "size": "1080x1350",
+      "bytes": 958971
+    },
+    {
+      "style": 4,
+      "style_id": "style4-bold-typo-3d",
+      "name_fa": "تایپوگرافی بولد و کادر هایلایت سه‌بعدی",
+      "name_en": "Bold Typography + 3D Highlight Box",
+      "type": "cover",
+      "composition": "style4-cover",
+      "file": "output/style-samples/style4-bold-typo-3d/cover.png",
+      "size": "1080x1350",
+      "bytes": 429647
+    },
+    {
+      "style": 4,
+      "style_id": "style4-bold-typo-3d",
+      "name_fa": "تایپوگرافی بولد و کادر هایلایت سه‌بعدی",
+      "name_en": "Bold Typography + 3D Highlight Box",
+      "type": "slide",
+      "composition": "style4-slide",
+      "file": "output/style-samples/style4-bold-typo-3d/slide.png",
+      "size": "1080x1350",
+      "bytes": 424776
+    },
+    {
+      "style": 5,
+      "style_id": "style5-duo-mockups-stand",
+      "name_fa": "دو موکاپ کلین روی استند",
+      "name_en": "Dual Clean Mockups on Stand",
+      "type": "cover",
+      "composition": "style5-cover",
+      "file": "output/style-samples/style5-duo-mockups-stand/cover.png",
+      "size": "1080x1350",
+      "bytes": 440656
+    },
+    {
+      "style": 5,
+      "style_id": "style5-duo-mockups-stand",
+      "name_fa": "دو موکاپ کلین روی استند",
+      "name_en": "Dual Clean Mockups on Stand",
+      "type": "slide",
+      "composition": "style5-slide",
+      "file": "output/style-samples/style5-duo-mockups-stand/slide.png",
+      "size": "1080x1350",
+      "bytes": 448464
+    },
+    {
+      "style": 6,
+      "style_id": "style6-prompt-box",
+      "name_fa": "باکس پرامپت و کد آماده اسکرین‌شات",
+      "name_en": "Screenshot-ready Prompt / Code Box",
+      "type": "cover",
+      "composition": "style6-cover",
+      "file": "output/style-samples/style6-prompt-box/cover.png",
+      "size": "1080x1350",
+      "bytes": 460739
+    },
+    {
+      "style": 6,
+      "style_id": "style6-prompt-box",
+      "name_fa": "باکس پرامپت و کد آماده اسکرین‌شات",
+      "name_en": "Screenshot-ready Prompt / Code Box",
+      "type": "slide",
+      "composition": "style6-slide",
+      "file": "output/style-samples/style6-prompt-box/slide.png",
+      "size": "1080x1350",
+      "bytes": 441692
+    }
+  ]
+}

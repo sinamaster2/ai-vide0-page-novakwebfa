@@ -1,0 +1,68 @@
+[
+  {
+    "id": "style1-voxel-mascot",
+    "n": 1,
+    "name_fa": "کاراکتر سه‌بعدی پیکسلی (مسکات نوا)",
+    "name_en": "3D Pixel / Voxel Mascot",
+    "component": "Style1Voxel.tsx",
+    "inspired_by": "167534b5262c774973a8c20d0c1b19f7.jpg",
+    "best_for": "کاور سری‌های آموزشی و تست ابزار، اسلایدهای آموزشی دوستانه، نتیجه‌ی مقایسه‌ها",
+    "composition_cover": "style1-cover",
+    "composition_slide": "style1-slide"
+  },
+  {
+    "id": "style2-editorial-grid",
+    "n": 2,
+    "name_fa": "مینیمالِ ادیتوریال و گرید",
+    "name_en": "Editorial Minimal Grid",
+    "component": "Style2Editorial.tsx",
+    "inspired_by": "24906c4bda323360ee389e4cacd41798.jpg",
+    "best_for": "معرفی سایت/ابزار با اسکرین‌شات، لیست منابع، اسلایدهای ذخیره‌کردنی",
+    "composition_cover": "style2-cover",
+    "composition_slide": "style2-slide"
+  },
+  {
+    "id": "style3-gradient-phone-steps",
+    "n": 3,
+    "name_fa": "گرادیانت بولد + موکاپ موبایل + کارت‌های مرحله‌ای",
+    "name_en": "Bold Gradient + Phone Mockup + Step Cards",
+    "component": "Style3Gradient.tsx",
+    "inspired_by": "0635674b2f662cd71f37f2c3cec3dff8.jpg",
+    "best_for": "آموزش گام‌به‌گام اپ و ابزار، «طریقه استفاده»، آموزش کسب درآمد",
+    "composition_cover": "style3-cover",
+    "composition_slide": "style3-slide"
+  },
+  {
+    "id": "style4-bold-typo-3d",
+    "n": 4,
+    "name_fa": "تایپوگرافی بولد و کادر هایلایت سه‌بعدی",
+    "name_en": "Bold Typography + 3D Highlight Box",
+    "component": "Style4Bold.tsx",
+    "inspired_by": ["0049c309b8351ddbc2e691100582898c.jpg", "2280d3b2cb857b29caa987ea8bd9246e.jpg"],
+    "best_for": "هوک خبری و فوری، عدد و آمار شوکه‌کننده، اعلام نتیجه‌ی برنده",
+    "composition_cover": "style4-cover",
+    "composition_slide": "style4-slide"
+  },
+  {
+    "id": "style5-duo-mockups-stand",
+    "n": 5,
+    "name_fa": "دو موکاپ کلین روی استند",
+    "name_en": "Dual Clean Mockups on Stand",
+    "component": "Style5Duo.tsx",
+    "inspired_by": "266f2a9f0bd0f4b13a77e7ee63b395c9.jpg",
+    "best_for": "مقایسه‌ی دو ابزار، قبل و بعد، دو نسخه‌ی یک پرامپت",
+    "composition_cover": "style5-cover",
+    "composition_slide": "style5-slide"
+  },
+  {
+    "id": "style6-prompt-box",
+    "n": 6,
+    "name_fa": "باکس پرامپت و کد آماده اسکرین‌شات",
+    "name_en": "Screenshot-ready Prompt / Code Box",
+    "component": "Style6Prompt.tsx",
+    "inspired_by": "SKILL.md: tutorial slides (سیوخور)",
+    "best_for": "اسلایدهای آموزشی سیوخور، پرامپت کامل آماده، کد و دستور قابل کپی",
+    "composition_cover": "style6-cover",
+    "composition_slide": "style6-slide"
+  }
+]
