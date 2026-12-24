@@ -6,6 +6,7 @@ import { NewsCard } from "./NewsCard";
 import { Reel, ReelProps } from "./reel/Reel";
 import { Caption } from "./reel/typing";
 import { StyleStills } from "./styles/Compositions";
+import { ExtraStills } from "./styles/extra/registry";
 
 type Story = {
   id: string;
@@ -22,6 +23,7 @@ type Story = {
 export const Root: React.FC = () => (
   <>
     <StyleStills />
+    <ExtraStills />
     {(stories as Story[]).map(({ id, label, headline, source, accent, titleUntil, captions, displayFont, highlight }) => (
       <Composition
         key={id}

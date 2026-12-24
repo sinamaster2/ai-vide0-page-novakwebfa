@@ -8,7 +8,8 @@
     "cut": "node cut.mjs",
     "cut:reels": "node cut-reels.mjs",
     "render:reels": "node render.mjs --reels",
-    "render:styles": "node render-styles.mjs"
+    "render:styles": "node render-styles.mjs",
+    "render:extras": "node render-extras.mjs"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.551",
