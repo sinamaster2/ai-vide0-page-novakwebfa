@@ -1,0 +1,63 @@
+[
+  {
+    "id": "chatgpt-dot-meetings-s1",
+    "slide_number": "01/03",
+    "eyebrow": "خبر امروز · ۲۴ دسامبر ۲۰۲۶",
+    "headline": [
+      "جلسه تموم نشده،",
+      "کارها آماده‌ست"
+    ],
+    "highlight": [
+      "جلسه",
+      "کارها"
+    ],
+    "body": [
+      "ChatGPT dot حرف‌های جلسه رو گوش می‌ده،",
+      "خلاصه و لیست کارها رو می‌سازه."
+    ],
+    "image": "media/slide1.jpg",
+    "image_alt": "تصویر رسمی OpenAI از خلاصهٔ جلسه و پیشنهاد کارها با پرسش @ChatGPT",
+    "source": "OpenAI release / ChatGPT Learn"
+  },
+  {
+    "id": "chatgpt-dot-meetings-s2",
+    "slide_number": "02/03",
+    "eyebrow": "چجوری شروع می‌شه؟",
+    "headline": [
+      "اول رضایت همه،",
+      "بعد «یادداشت» رو بزن"
+    ],
+    "highlight": [
+      "رضایت",
+      "یادداشت"
+    ],
+    "body": [
+      "از یادآور تقویم باز می‌شه.",
+      "وسط جلسه خصوصی می‌تونی بپرسی قرار چه شد."
+    ],
+    "image": "media/slide2.png",
+    "image_alt": "اسکرین‌شات رسمی OpenAI از یادآور تقویم و مراحل Consent، Take notes، Ask privately، Stop، Find notes",
+    "source": "OpenAI / ChatGPT Learn"
+  },
+  {
+    "id": "chatgpt-dot-meetings-s3",
+    "slide_number": "03/03",
+    "eyebrow": "نتیجه و محدودیت‌ها",
+    "headline": [
+      "خلاصه و کارها،",
+      "تو Space ذخیره می‌شه"
+    ],
+    "highlight": [
+      "خلاصه",
+      "Space"
+    ],
+    "body": [
+      "فقط Business و Enterprise روی مک، macOS 26.1218.0+",
+      "در Enterprise ادمین دسترسی رو فعال می‌کنه",
+      "پیش‌نویس کارها رو قبل از فرستادن چک کن"
+    ],
+    "image": "media/slide3.png",
+    "image_alt": "اسکرین‌شات رسمی OpenAI Help Center از یادداشت جلسه با My notes، Summary و Action items",
+    "source": "OpenAI Help Center"
+  }
+]

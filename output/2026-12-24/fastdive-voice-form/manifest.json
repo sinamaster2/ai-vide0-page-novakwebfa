@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-24",
+  "checked_at": "2026-12-24",
+  "handle": "novakweb.fa",
+  "topic_slug": "fastdive-voice-form",
+  "format": "reel",
+  "status": "review_required",
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationInFrames": 810
+  },
+  "composition_id": "reel-fastdive-voice-form",
+  "audience": "تولیدکنندهٔ محتوا، مدیر کسب‌وکار و صاحب آنلاین‌شاپ (غیرفنی)",
+  "persian_title": "با یه جمله، فرم مشتری رو پر کن",
+  "hook": "با یه جمله، فرم مشتری رو پر کن",
+  "hook_note": "تیتر ۳ ثانیه اول، سپس زیرنویس‌های تایپ‌شونده با تکیه بر دموی واقعی",
+  "scene_text": [
+    {
+      "frames": "0-89",
+      "type": "title",
+      "text": [
+        "با یه جمله،",
+        "فرم مشتری رو پر‌کن"
+      ],
+      "note": "دموی واقعی در قاب مرورگر مک، کاور آماده در فریم ۰"
+    },
+    {
+      "frames": "90-210",
+      "type": "caption",
+      "text": [
+        "ببین، یه جمله گفته،",
+        "کل فرم مشتری پر‌شده!"
+      ]
+    },
+    {
+      "frames": "210-330",
+      "type": "caption",
+      "text": [
+        "اسم، شهر، پلان و تیک،",
+        "زیر ۳‌ثانیه ذخیره شد."
+      ]
+    },
+    {
+      "frames": "330-450",
+      "type": "caption",
+      "text": [
+        "قبل از ارسال، پرداخت یا حذف،",
+        "ازت اجازه می‌گیره."
+      ]
+    },
+    {
+      "frames": "450-570",
+      "type": "caption",
+      "text": [
+        "اما فعلاً فقط مک اپل‌سیلیکون،",
+        "macOS 26 به بالا."
+      ]
+    },
+    {
+      "frames": "570-690",
+      "type": "caption",
+      "text": [
+        "رایگان و متن‌بازه، ولی",
+        "Claude Code یا کلید می‌خواد."
+      ]
+    },
+    {
+      "frames": "690-810",
+      "type": "caption",
+      "text": [
+        "صداها ۳۱ زبانه، ولی",
+        "فارسی تو لیستش نیست."
+      ]
+    }
+  ],
+  "suggested_caption": "امروز Product Hunt رو چک کردم، Fastdive توی رتبهٔ ۵ برتر بود 👀\nدموی واقعی‌ش رو دیدم: یه جمله می‌گی «اسم و شهر و پلان رو بذار، تیک خبر رو بزن، ذخیره کن» و خودش تو فرم مشتری می‌نویسه. برای صاحب آنلاین‌شاپ یا مدیری که مدام جزئیات مشتری رو پر می‌کنه، جالبه.\n\nاما قبل از نصب، اینا رو بدون:\n• فقط روی مک اپل‌سیلیکون و macOS 26 به بالا اجرا می‌شه\n• رایگان و متن‌بازه (Apache 2.0)، ولی Claude Code یا کلید Claude / Google / OpenAI می‌خواد\n• اپل هنوز اون رو تأیید (notarize) نکرده و نصبش از ترمیناله\n• قبل از ارسال، پرداخت یا حذف ازت اجازه می‌گیره و رمز عبور رو نمی‌نویسه\n• صوتش ۳۱ زبان داره، فارسی فعلاً تو لیستش نیست\n\nدمو و مخزن رسمی: github.com/velofy/fastdive\nصفحهٔ محصول: fastdive.velofy.co\nلانچ Product Hunt: producthunt.com/products/fastdive\n#هوش_مصنوعی #اتوماسیون #آنلاین_شاپ #novakweb",
+  "official_source": {
+    "name": "Fastdive by Velofy — مخزن رسمی گیت‌هاب و صفحهٔ محصول",
+    "product_page": "https://fastdive.velofy.co/",
+    "github": "https://github.com/velofy/fastdive",
+    "product_hunt": "https://www.producthunt.com/products/fastdive",
+    "license": "Apache-2.0 (https://github.com/velofy/fastdive/blob/main/LICENSE)",
+    "checked_at": "2026-12-24"
+  },
+  "real_demo_link": "https://github.com/velofy/fastdive/blob/main/docs/images/run.webp",
+  "real_demo_local": "public/reels/fastdive-voice-form.mp4",
+  "real_demo_details": "فایل MP4 صرفاً از مدیای رسمی مخزن velofy/fastdive ساخته شده: انیمیشن دموی واقعی docs/images/run.webp (ثبت صدا و پر کردن فرم مشتری در ۵ مرحله، ۲۸۲ فریم، ۹٫۴ ثانیه)، سپس نگه‌داشتن آخرین فریم واقعی تا ثانیهٔ ۱۱، اسکرین‌شات رسمی docs/images/question.webp از ثانیهٔ ۱۱ تا ۱۸ و اسکرین‌شات رسمی docs/images/show.webp از ثانیهٔ ۱۸ تا ۲۷. هیچ انیمیشن یا فریم مصنوعی جای دموی واقعی ساخته نشده است.",
+  "freshness_reason": "مخزن رسمی در ۲۲ دسامبر ۲۰۲۶ ایجاد و تا ۲۴ دسامبر ۲۰۲۶ (ساعت ۱۵:۴۴ UTC) به‌روزرسانی شده؛ نسخهٔ v1.0.0 در ۲۲ دسامبر و v1.6.0 در ۲۳ دسامبر منتشر شده و Fastdive امروز ۲۴ دسامبر ۲۰۲۶ در Product Hunt در رتبهٔ ۵ با حدود ۱۰۰ امتیاز قرار دارد (huntmonitor.co/day/2026-12-24).",
+  "limitations_stated": [
+    "فقط مک با تراشهٔ Apple silicon و macOS 26 یا بالاتر",
+    "رایگان و متن‌باز است، اما به Claude Code یا کلید Claude / Google / OpenAI نیاز دارد",
+    "Apple هنوز برنامه را notarize نکرده و نصب از طریق ترمینال Homebrew انجام می‌شود",
+    "۳۱ زبان صوتی دارد؛ فارسی در فهرست زبان‌های اعلام‌شده نیست",
+    "طبق سایت رسمی، از ثانیهٔ آخر دستور تا ذخیرهٔ فرم زیر ۳ ثانیه بوده؛ کندترین از ۵ بار تست ۵ ثانیه طول کشیده",
+    "قبل از ارسال، پرداخت یا حذف اجازه می‌گیرد و رمز عبور را تایپ نمی‌کند"
+  ],
+  "display_permission": "مدیا از مخزن متن‌باز رسمی با مجوز Apache-2.0 (source/LICENSE-Apache-2.0.txt)، مناسب برای بررسی و استفادهٔ ادیتوریال با ذکر منبع.",
+  "visual_identity": {
+    "background": "روشن گرید نقطه‌ای (#F7F9FC، GridBackdrop از template)",
+    "browser_frame": "MacWindow گوشه‌گرد از template",
+    "blue": "#0057FF",
+    "yellow": "#FFD400",
+    "headline_font": "Edameh",
+    "body_font": "IRANSansX",
+    "headline_safe_width_px": 940,
+    "reel_bottom_clear_zone_px": 356
+  },
+  "review_status": "review_required",
+  "publishing": "هیچ انتشار، زمان‌بندی Buffer یا ارسال به اینستاگرام انجام نشده است."
+}

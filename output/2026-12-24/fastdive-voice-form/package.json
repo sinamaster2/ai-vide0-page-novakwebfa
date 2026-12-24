@@ -1,0 +1,21 @@
+{
+  "name": "novakweb-reel-2026-12-24-fastdive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trial news reel for novakweb.fa — Fastdive voice form demo (real official demo, review_required)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "check:still": "remotion still src/index.ts reel-fastdive-voice-form /tmp/novakweb-fastdive-check.png --frame=0",
+    "render": "remotion render src/index.ts reel-fastdive-voice-form /tmp/novakweb-fastdive-review.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}

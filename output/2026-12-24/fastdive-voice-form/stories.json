@@ -1,0 +1,18 @@
+[
+  {
+    "id": "fastdive-voice-form",
+    "label": "خبر امروز",
+    "headline": [
+      "با یه جمله،",
+      "فرم مشتری رو پر‌کن"
+    ],
+    "source": [
+      "fastdive.velofy.co"
+    ],
+    "accent": "#0057FF",
+    "highlight": [
+      "جمله",
+      "فرم"
+    ]
+  }
+]

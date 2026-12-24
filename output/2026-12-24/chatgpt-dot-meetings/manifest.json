@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-24",
+  "checked_at": "2026-12-24",
+  "handle": "novakweb.fa",
+  "topic_slug": "chatgpt-dot-meetings",
+  "format": "carousel",
+  "status": "review_required",
+  "dimensions": {
+    "width": 1080,
+    "height": 1350,
+    "slides": 3
+  },
+  "composition_ids": [
+    "chatgpt-dot-meetings-s1",
+    "chatgpt-dot-meetings-s2",
+    "chatgpt-dot-meetings-s3"
+  ],
+  "audience": "مدیر کسب‌وکار، تولیدکنندهٔ محتوا و صاحب آنلاین‌شاپ (غیرفنی)",
+  "persian_title": "جلسه تموم نشده، کارها آماده‌ست",
+  "hook": "جلسه تموم نشده، کارها آماده‌ست",
+  "slide_text": [
+    {
+      "slide": 1,
+      "composition_id": "chatgpt-dot-meetings-s1",
+      "headline": [
+        "جلسه تموم نشده،",
+        "کارها آماده‌ست"
+      ],
+      "body": [
+        "ChatGPT dot حرف‌های جلسه رو گوش می‌ده،",
+        "خلاصه و لیست کارها رو می‌سازه."
+      ],
+      "media": "media/slide1.jpg",
+      "media_alt": "تصویر رسمی OpenAI از خلاصهٔ جلسه و پیشنهاد کارها با پرسش @ChatGPT",
+      "media_source": "OpenAI release / ChatGPT Learn"
+    },
+    {
+      "slide": 2,
+      "composition_id": "chatgpt-dot-meetings-s2",
+      "headline": [
+        "اول رضایت همه،",
+        "بعد «یادداشت» رو بزن"
+      ],
+      "body": [
+        "از یادآور تقویم باز می‌شه.",
+        "وسط جلسه خصوصی می‌تونی بپرسی قرار چه شد."
+      ],
+      "media": "media/slide2.png",
+      "media_alt": "اسکرین‌شات رسمی OpenAI از یادآور تقویم و مراحل Consent، Take notes، Ask privately، Stop، Find notes",
+      "media_source": "OpenAI / ChatGPT Learn"
+    },
+    {
+      "slide": 3,
+      "composition_id": "chatgpt-dot-meetings-s3",
+      "headline": [
+        "خلاصه و کارها،",
+        "تو Space ذخیره می‌شه"
+      ],
+      "body": [
+        "فقط Business و Enterprise روی مک، macOS 26.1218.0+",
+        "در Enterprise ادمین دسترسی رو فعال می‌کنه",
+        "پیش‌نویس کارها رو قبل از فرستادن چک کن"
+      ],
+      "media": "media/slide3.png",
+      "media_alt": "اسکرین‌شات رسمی OpenAI Help Center از یادداشت جلسه با My notes، Summary و Action items",
+      "media_source": "OpenAI Help Center"
+    }
+  ],
+  "suggested_caption": "جلسه‌ها معمولاً پر از تصمیم و قول‌هایی می‌شن که آخرش کسی یادش نمی‌مونه 😅\nخبر امروز OpenAI: ChatGPT dot توی جلسه‌های زنده گوش می‌ده، یادداشت و لیست کارها رو تو ChatGPT Space ذخیره می‌کنه و می‌تونی وسط بحث خصوصی ازش بپرسی «روی چی توافق کردیم؟».\nبرای مدیرها و تولیدکننده‌های محتوا که با تیم و مشتری جلسه دارن، کاربرد روشنی داره.\n\nمحدودیت‌های مهم:\n• فعلاً فقط برای Business و Enterprise در اپ مک (macOS 26.1218.0 یا بالاتر)\n• در Enterprise ادمین باید دسترسی رو فعال کنه\n• به‌عنوان participant وارد جلسه نمی‌شه و همه‌رو مطلع نمی‌کنه؛ پس هر بار قبل از ضبط رضایت همه رو بگیر\n• یادداشت‌ها پیش‌فرض خصوصین؛ پیش‌نویس کارها خودکار فرستاده نمی‌شن و باید چک‌شون کنی\n\nمنبع رسمی: learn.chatgpt.com/docs/dots/meetings\nراهنمای یادداشت‌ها: help.openai.com/en/articles/20001546\n#هوش_مصنوعی #جلسه #بهره_وری #novakweb",
+  "official_source": {
+    "name": "OpenAI — ChatGPT Learn و مرکز راهنمایی OpenAI",
+    "product_guide": "https://learn.chatgpt.com/docs/dots/meetings",
+    "help_center": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+    "meetings_plugin_help": "https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt",
+    "product_hunt": "https://www.producthunt.com/products/openai",
+    "checked_at": "2026-12-24"
+  },
+  "real_demo_link": "https://learn.chatgpt.com/docs/dots/meetings",
+  "official_screenshot_links": [
+    "https://images.ctfassets.net/j22is2dtoxu1/lbas_img_Zq-OVrUNs0OUJ2Mnjmyp6-Ct5gmWSdC9DLs7_2-1RQw/46ee70977352ba3f335ed821dff129e8/lbas_img_Zq-OVrUNs0OUJ2Mnjmyp6-Ct5gmWSdC9DLs7_2-1RQw.png?q=80&fm=webp&w=1240",
+    "https://learn.chatgpt.com/docs/dots/meetings",
+    "https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt"
+  ],
+  "real_demo_details": "هر سه اسلاید از تصاویر رسمی OpenAI مربوط به همین قابلیت استفاده می‌کند: ۱) گرافیک رسمی خلاصهٔ جلسه و @ChatGPT (منتشرشده توسط OpenAI و بازنشرشده در blog.dvx.ventures)، ۲) فریم از راهنمای رسمی OpenAI / ChatGPT Learn با یادآور تقویم و مراحل Consent تا Find notes (بازنشرشده با ذکر Source: OpenAI در magica.com)، ۳) اسکرین‌شات رسمی مرکز راهنمایی OpenAI (images.ctfassets.net، articles/20001546) با My notes، Summary و Action items.",
+  "freshness_reason": "قابلیت «Take meeting notes with your dot» در ۲۲ دسامبر ۲۰۲۶ اعلام شد و صفحهٔ رسمی ChatGPT Learn و Help Center OpenAI تا ۲۴ دسامبر ۲۰۲۶ (۲۱ ساعت پیش از بررسی امروز) به‌روزرسانی شده‌اند؛ همچنین «ChatGPT Dot for Meetings» امروز ۲۴ دسامبر ۲۰۲۶ در Product Hunt رتبهٔ ۷ را دارد (huntmonitor.co/day/2026-12-24).",
+  "limitations_stated": [
+    "فقط برای نشست‌های ChatGPT Business و Enterprise در اپ دسکتاپ مک (macOS 26.1218.0 یا بالاتر)",
+    "در Enterprise ادمین باید قابلیت را برای Workspace یا نقش فعال کند",
+    "دات وارد جلسه نمی‌شود و کسی را مطلع نمی‌کند؛ باید پیش از هر بار ضبط رضایت همه را بگیرید",
+    "ترک تماس لزوماً ضبط را متوقف نمی‌کند؛ باید Stop بزنید",
+    "یادداشت‌ها پیش‌فرض فقط برای شما قابل‌دیدند و پیش‌نویس‌های کارها باید پیش از ارسال بررسی شوند",
+    "داشتن dot به‌تنهایی کافی نیست و دسترسی به این قابلیت جداگانه است"
+  ],
+  "display_permission": "اسکرین‌شات مرکز راهنمایی OpenAI مستقیماً از images.ctfassets.net (سایت رسمی OpenAI) است؛ دو تصویر دیگر گرافیک‌های رسمی OpenAI هستند که توسط نشریات معتبر بازنشر شده‌اند و منبع آن‌ها OpenAI ذکر شده است. پیش از انتشار نهایی، بررسی حقوقی/ادیتوریال بازنشر تصاویر توسط تیم انسان الزامی است (review_required).",
+  "visual_identity": {
+    "background": "روشن گرید نقطه‌ای (#F7F9FC، GridBackdrop از template)",
+    "browser_frame": "MacWindow گوشه‌گرد از template",
+    "blue": "#0057FF",
+    "yellow": "#FFD400",
+    "headline_font": "Edameh",
+    "body_font": "IRANSansX",
+    "headline_safe_width_px": 940,
+    "frame_zero_ready": true
+  },
+  "review_status": "review_required",
+  "publishing": "هیچ انتشار، زمان‌بندی Buffer یا ارسال به اینستاگرام انجام نشده است."
+}

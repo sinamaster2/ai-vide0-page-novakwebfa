@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-24",
+  "checked_at": "2026-12-24",
+  "handle": "novakweb.fa",
+  "line": "لاین اخبار و ترند روز (نسخهٔ آزمایشی برای بررسی انسانی)",
+  "status": "review_required",
+  "publishing": "هیچ انتشار، زمان‌بندی Buffer یا ارسال به اینستاگرام انجام نشده است.",
+  "outputs": [
+    {
+      "topic_slug": "fastdive-voice-form",
+      "format": "reel",
+      "manifest": "fastdive-voice-form/manifest.json",
+      "persian_title": "با یه جمله، فرم مشتری رو پر کن",
+      "hook": "با یه جمله، فرم مشتری رو پر کن",
+      "official_source": "https://fastdive.velofy.co/",
+      "real_demo_link": "https://github.com/velofy/fastdive/blob/main/docs/images/run.webp",
+      "checked_at": "2026-12-24",
+      "status": "review_required"
+    },
+    {
+      "topic_slug": "chatgpt-dot-meetings",
+      "format": "carousel",
+      "manifest": "chatgpt-dot-meetings/manifest.json",
+      "persian_title": "جلسه تموم نشده، کارها آماده‌ست",
+      "hook": "جلسه تموم نشده، کارها آماده‌ست",
+      "official_source": "https://learn.chatgpt.com/docs/dots/meetings",
+      "real_demo_link": "https://learn.chatgpt.com/docs/dots/meetings",
+      "checked_at": "2026-12-24",
+      "status": "review_required"
+    }
+  ]
+}

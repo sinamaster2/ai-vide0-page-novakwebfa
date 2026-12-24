@@ -1,0 +1,21 @@
+{
+  "name": "novakweb-carousel-2026-12-24-chatgpt-dot-meetings",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trial news carousel for novakweb.fa — ChatGPT dot in meetings (official OpenAI screenshots, review_required)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "check:still": "remotion still src/index.ts chatgpt-dot-meetings-s1 /tmp/novakweb-dot-s1-check.png",
+    "render": "remotion render src/index.ts chatgpt-dot-meetings-s1 /tmp/novakweb-dot-s1-review.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}
