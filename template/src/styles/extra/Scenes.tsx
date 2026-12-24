@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { NovaVoxel } from "../Voxel";
+import { Person } from "../nx/Voxel2";
 import { BLUE, BrandBar, ChatScreen, Check, DISPLAY_FONT, FitText, FONT, Glyph, GlyphKind, INK, PhoneFrame, Pill, SAFE, SHADOW_3D_DARK, SHADOW_3D_LIGHT, Sparkle, Tile, Title, YELLOW } from "./kit";
 
 /** Scene family — mascot desk, isometric steps, signpost, split before/after, app collage. */
@@ -31,7 +31,7 @@ export const MascotDesk: React.FC<MascotDeskProps> = ({ headline, highlight, sub
     <div style={{ position: "absolute", right: 120, top: 1046, width: 320, height: 16, borderRadius: 8, background: "#9FB0DA" }} />
     {/* mug */}
     <div style={{ position: "absolute", left: 160, top: 990, width: 70, height: 70, borderRadius: "10px 10px 22px 22px", background: YELLOW, boxShadow: "inset -10px 0 0 rgba(0,0,0,.12)" }} />
-    <NovaVoxel u={14} style={{ position: "absolute", left: 310, top: 640 }} />
+    <Person u={13} kind="man" plate={null} style={{ position: "absolute", left: 330, top: 600 }} />
     {chips.map((c, i) => {
       const pos = [{ left: 80, top: 640 }, { right: 70, top: 600 }, { left: 120, top: 860 }][i];
       return (

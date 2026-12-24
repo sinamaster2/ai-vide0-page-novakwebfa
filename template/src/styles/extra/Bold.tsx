@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { NovaVoxel } from "../Voxel";
+import { Person } from "../nx/Voxel2";
 import { BLUE, BookmarkIcon, BrandBar, Check, Cross, FitText, FONT, DISPLAY_FONT, Glyph, GlyphKind, HANDLE, HeartIcon, INK, NovaMark, Pill, SAFE, SAFE_W, SendIcon, Sparkle, Tile, Title, SHADOW_3D_LIGHT, YELLOW, W } from "./kit";
 
 /** Bold / dark / blue / red family — headline-driven layouts. */
@@ -69,7 +69,7 @@ export const BlackHero: React.FC<BlackHeroProps> = ({ tag, headline, highlight, 
       <div style={{ display: "flex", justifyContent: "flex-end" }}><Pill bg="transparent" color={YELLOW} size={28} border={`2.5px solid ${YELLOW}`}>{tag}</Pill></div>
       <Title lines={headline} highlight={highlight} variant="outline" max={118} color="#fff" align="start" shadow={SHADOW_3D_LIGHT} lineHeight={1.34} />
     </Fill>
-    <NovaVoxel u={17} style={{ position: "absolute", left: 10, top: 760 }} />
+    <Person u={15} kind="man" pose="wave" plate="#FFD43B" edge="#003BB3" style={{ position: "absolute", left: 20, top: 770 }} />
     <div style={{ position: "absolute", right: SAFE.x, top: 800, width: 470, display: "flex", flexDirection: "column", gap: 28, alignItems: "flex-end" }}>
       <FitText lines={sub} width={470} max={38} color="#C9D4F5" align="start" lineHeight={1.75} />
       <Pill bg={BLUE} color={YELLOW} size={32} style={{ boxShadow: "0 7px 0 #002A80" }}>{cta}</Pill>

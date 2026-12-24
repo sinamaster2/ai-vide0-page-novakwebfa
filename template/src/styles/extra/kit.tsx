@@ -25,13 +25,7 @@ export const Paper: React.FC<{
   footer?: boolean;
   children: React.ReactNode;
 }> = ({ tone = CREAM, index = 1, total = 6, meta = "instagram", footer = true, children }) => (
-  <AbsoluteFill style={{ background: tone.bg, fontFamily: FONT, color: tone.ink }}>
-    {Array.from({ length: 8 }, (_, i) => (
-      <div key={`c${i}`} style={{ position: "absolute", top: 0, bottom: 0, left: i * 135, width: 2, background: tone.grid }} />
-    ))}
-    {Array.from({ length: 11 }, (_, i) => (
-      <div key={`r${i}`} style={{ position: "absolute", left: 0, right: 0, top: i * 135 + 20, height: 2, background: tone.grid }} />
-    ))}
+  <AbsoluteFill style={{ background: `radial-gradient(820px 620px at 100% 0%, rgba(255,212,0,.24), transparent 62%), radial-gradient(900px 700px at 0% 100%, rgba(0,87,255,.14), transparent 62%), ${tone.bg}`, fontFamily: FONT, color: tone.ink }}>
     <div style={{ position: "absolute", inset: 36, border: `2px solid ${tone.frame}`, borderRadius: 30 }} />
     <div dir="ltr" style={{ position: "absolute", top: SAFE.top, left: SAFE.x, right: SAFE.x, display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
       <div style={{ fontSize: 28, lineHeight: 1.4 }}>

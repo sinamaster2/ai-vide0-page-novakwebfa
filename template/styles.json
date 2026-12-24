@@ -13,8 +13,8 @@
   {
     "id": "style2-editorial-grid",
     "n": 2,
-    "name_fa": "مینیمالِ ادیتوریال و گرید",
-    "name_en": "Editorial Minimal Grid",
+    "name_fa": "مینیمالِ ادیتوریال (درخشش ملایم، بدون گرید)",
+    "name_en": "Editorial Minimal (soft glow, no grid)",
     "component": "Style2Editorial.tsx",
     "inspired_by": "24906c4bda323360ee389e4cacd41798.jpg",
     "best_for": "معرفی سایت/ابزار با اسکرین‌شات، لیست منابع، اسلایدهای ذخیره‌کردنی",

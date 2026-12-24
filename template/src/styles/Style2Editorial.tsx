@@ -14,24 +14,16 @@ import {
   W,
 } from "./shared";
 
-/** STYLE 2 — Editorial minimal: cream paper, fine grid, thin frame, screenshot/prompt box, 01/06 counter + Save. */
+/** STYLE 2 — Editorial minimal: cream paper, soft blue/yellow glow (no grid), thin frame, screenshot/prompt box, 01/06 counter + Save. */
 
-const PAPER = "#FCF1EA";
+const PAPER = "#F3F7FF";
 const INK2 = "#3F3631";
 const AMBER = "#E7A23B";
 const GRID = "rgba(214,160,120,0.22)";
 
 const Paper: React.FC<{ children: React.ReactNode; index: number; total: number }> = ({ children, index, total }) => {
-  const cols = Array.from({ length: 8 }, (_, i) => i);
-  const rows = Array.from({ length: 11 }, (_, i) => i);
   return (
-    <AbsoluteFill style={{ background: PAPER, fontFamily: FONT, color: INK2 }}>
-      {cols.map((i) => (
-        <div key={`c${i}`} style={{ position: "absolute", top: 0, bottom: 0, left: i * 135 + 0, width: 2, background: GRID }} />
-      ))}
-      {rows.map((i) => (
-        <div key={`r${i}`} style={{ position: "absolute", left: 0, right: 0, top: i * 135 + 20, height: 2, background: GRID }} />
-      ))}
+    <AbsoluteFill style={{ background: `radial-gradient(820px 620px at 100% 0%, rgba(255,212,0,.26), transparent 62%), radial-gradient(900px 700px at 0% 100%, rgba(0,87,255,.16), transparent 62%), ${PAPER}`, fontFamily: FONT, color: INK2 }}>
       {/* thin outline frame */}
       <div style={{ position: "absolute", inset: 36, border: "2px solid rgba(63,54,49,.28)", borderRadius: 30 }} />
 

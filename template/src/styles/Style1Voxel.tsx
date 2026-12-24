@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { NovaVoxel } from "./Voxel";
+import { Person } from "./nx/Voxel2";
 import { FitText, FONT, HANDLE, NovaMark, pad2, SAFE, SAFE_W, Title, W } from "./shared";
 
 /** STYLE 1 — 3D pixel / voxel mascot ("Nova") standing on a stand. Covers + educational slides. */
@@ -60,7 +60,7 @@ export const Style1Cover: React.FC<Style1CoverProps> = ({ headline, highlight, s
       <FitText lines={sub} width={820} max={34} color={BROWN} weight={500} align="center" style={{ margin: "26px auto 0" }} />
     </div>
 
-    <NovaVoxel u={16.5} style={{ position: "absolute", left: (W - 430) / 2, top: 705 }} />
+    <Person u={16} kind="man" plate="#FFD43B" edge="#003BB3" style={{ position: "absolute", left: (W - 416) / 2, top: 700 }} />
 
     <div
       dir="rtl"
@@ -147,7 +147,7 @@ export const Style1Slide: React.FC<Style1SlideProps> = ({ index, total, headline
     </div>
 
     {/* mascot with a speech bubble */}
-    <NovaVoxel u={8.5} style={{ position: "absolute", left: SAFE.x - 20, top: 972 }} />
+    <Person u={8} kind="man" pose="wave" plate="#FFD43B" edge="#003BB3" style={{ position: "absolute", left: SAFE.x - 10, top: 980 }} />
     <div
       dir="rtl"
       style={{
