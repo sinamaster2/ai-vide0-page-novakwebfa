@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-24",
+  "slug": "agentic-video-studio",
+  "type": "reel",
+  "title": "استودیوی ویدیوی ایجنتی: از ایده تا تدوین نهایی",
+  "cover": "cover.png",
+  "instagram": {
+    "caption": "یه ایده می‌دی، بعدش می‌بینی که شات‌به‌شات پلن کرده، فوتیج ساخته، صدا گذاشته و تدوین کرده.\n\nLumier (که توی Product Hunt هفته‌ی ۱۴ دسامبر اول شد) یه استودیوی ویدیوی ایجنتیه: از Veo 3.1 و Kling 4.0 و Seedance 2.5 استفاده می‌کنه، کاراکتر و محصول رو بین شات‌ها ثابت نگه می‌داره و آخرش یه تایم‌لاین کامل برای دستکاری دستی می‌ده.\n\nنکته‌ی مهم برای ما: MCP داره، پس می‌شه از داخل Claude صداش زد.\n\nپلن رایگان ۱۰۰ کردیت یک‌بار‌مصرف داره؛ Creator ماهی ۱۹ دلار.\n\nبرای ریلز بعدی، این رو امتحان می‌کنی یا نه؟",
+    "hashtags": [
+      "#تولید_ویدیو",
+      "#هوش_مصنوعی",
+      "#AIVideo",
+      "#ستودیو_ویدیو",
+      "#محتوان_ویسنده",
+      "#MCP",
+      "#novakweb"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Product Hunt · Lumier",
+      "url": "https://www.producthunt.com/leaderboard/weekly/2026/51"
+    },
+    {
+      "name": "The Tool Nerd · 10 AI tools, Dec 22 2026",
+      "url": "https://www.thetoolnerd.com/p/new-ai-tools-this-week-dec-22-2026"
+    }
+  ],
+  "videos": [
+    {
+      "id": "r2-agentic-video-studio",
+      "file": "reels/r2-agentic-video-studio.mp4",
+      "cover": "reels/r2-agentic-video-studio-cover.png",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "durationSeconds": 24,
+      "label": "ریلز",
+      "headline": [
+        "لانچ رو بسپار به ایجنت",
+        "خودش شات می‌سازه و تدوین می‌کنه"
+      ],
+      "note": "Lumier · استودیوی ویدیوی ایجنتی · Y Combinator",
+      "sources": [
+        "Product Hunt"
+      ],
+      "captions": [
+        "یه ایده رو تایپ می‌کنی، · یا با صدا می‌گی.",
+        "اول شات‌به‌شات پلن می‌کنه: · نما، حرکت، نور.",
+        "بعد فوتیج می‌سازه با Veo و Kling · به‌همراه صدا و موزیک.",
+        "آخرش خودش تدوین می‌کنه · و یه MP4 آماده می‌ده.",
+        "از داخل Claude هم · با MCP می‌تونی صداش کنی.",
+        "پلن رایگان ۱۰۰ کردیت داره، · Creator ماهی ۱۹ دلار."
+      ]
+    }
+  ]
+}

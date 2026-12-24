@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-24",
+  "counts": {
+    "reels": 3,
+    "carousels": 3,
+    "videos": 12
+  },
+  "topics": [
+    {
+      "slug": "agentic-video-studio",
+      "type": "reel",
+      "title": "استودیوی ویدیوی ایجنتی: از ایده تا تدوین نهایی",
+      "cover": "agentic-video-studio/cover.png",
+      "files": [
+        "agentic-video-studio/reels/r2-agentic-video-studio.mp4"
+      ],
+      "manifest": "agentic-video-studio/manifest.json"
+    },
+    {
+      "slug": "ai-motion-graphics",
+      "type": "carousel",
+      "title": "سه راه برای موشن گرافیک با هوش مصنوعی (بدون نرم‌افزار سنگین)",
+      "cover": "ai-motion-graphics/cover.png",
+      "files": [
+        "ai-motion-graphics/carousels/c4-ai-motion-s1.mp4",
+        "ai-motion-graphics/carousels/c4-ai-motion-s2.mp4",
+        "ai-motion-graphics/carousels/c4-ai-motion-s3.mp4"
+      ],
+      "manifest": "ai-motion-graphics/manifest.json"
+    },
+    {
+      "slug": "ai-video-models",
+      "type": "carousel",
+      "title": "سه مدل ویدیویی که این هفته سر و صدا کردن",
+      "cover": "ai-video-models/cover.png",
+      "files": [
+        "ai-video-models/carousels/c5-video-models-s1.mp4",
+        "ai-video-models/carousels/c5-video-models-s2.mp4",
+        "ai-video-models/carousels/c5-video-models-s3.mp4"
+      ],
+      "manifest": "ai-video-models/manifest.json"
+    },
+    {
+      "slug": "claude-code-file-transfer",
+      "type": "reel",
+      "title": "Claude Code حالا فایل‌ها را مستقیم به اپ‌های کاری می‌فرستد",
+      "cover": "claude-code-file-transfer/cover.png",
+      "files": [
+        "claude-code-file-transfer/reels/r1-claude-code-files.mp4"
+      ],
+      "manifest": "claude-code-file-transfer/manifest.json"
+    },
+    {
+      "slug": "openbot-agent-team",
+      "type": "reel",
+      "title": "OpenBot: یک تیم ایجنت روی لپ‌تاپ خودت، با پلن فعلی‌ات",
+      "cover": "openbot-agent-team/cover.png",
+      "files": [
+        "openbot-agent-team/reels/r3-openbot-team.mp4"
+      ],
+      "manifest": "openbot-agent-team/manifest.json"
+    },
+    {
+      "slug": "shop-agent-stack",
+      "type": "carousel",
+      "title": "سه ایجنت برای فروشگاه آنلاین: برند، تیم فروش، اینفلوئنسر",
+      "cover": "shop-agent-stack/cover.png",
+      "files": [
+        "shop-agent-stack/carousels/c6-shop-agents-s1.mp4",
+        "shop-agent-stack/carousels/c6-shop-agents-s2.mp4",
+        "shop-agent-stack/carousels/c6-shop-agents-s3.mp4"
+      ],
+      "manifest": "shop-agent-stack/manifest.json"
+    }
+  ]
+}

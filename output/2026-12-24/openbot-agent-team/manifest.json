@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "slug": "openbot-agent-team",
+  "type": "reel",
+  "title": "OpenBot: یک تیم ایجنت روی لپ‌تاپ خودت، با پلن فعلی‌ات",
+  "cover": "cover.png",
+  "instagram": {
+    "caption": "یه اپ دسکتاپ که چند ایجنت رو کنار هم می‌چرخونه، با همون اشتراک ChatGPT و Claude که خودت داری.\n\nOpenBot (ساخت Synthetify Labs، لهستان) برای استفاده‌ی شخصی رایگانه و روی مک، ویندوز و لینوکس نصب می‌شه. Codex با پلن ChatGPT لاگین می‌کنه، Claude Code با پلن Claude و Gemini با پلن گوگل.\n\nولی دو نکته که باید بدونی: استفاده‌ی کاری لایسنس تجاری می‌خواد (Starter از ماهی ۱۲ دلار) و سورسش هم با لایسنس PolyForm Noncommercial منتشر شده — یعنی source-available، نه واقعاً open source.\n\nبرای تیم کوچیک، گرون‌ترین بخشش هزینه‌ی خود مدل‌هاست، نه اشتراک نرم‌افزار.\n\nتوی کامنت بگو کدوم کار رو اول به ایجنت می‌سپاری؟",
+    "hashtags": [
+      "#ایجنت_هوش_مصنوعی",
+      "#OpenBot",
+      "#هوش_مصنوعی",
+      "#اتوماسیون_کسب_وکار",
+      "#AI_Agent",
+      "#novakweb"
+    ]
+  },
+  "sources": [
+    {
+      "name": "openbot.run",
+      "url": "https://openbot.run"
+    },
+    {
+      "name": "jeankist · OpenBot guide",
+      "url": "https://jeankist.com/en/openbot/"
+    },
+    {
+      "name": "GitHub · nightly-labs/openbot",
+      "url": "https://github.com/nightly-labs/openbot"
+    }
+  ],
+  "videos": [
+    {
+      "id": "r3-openbot-team",
+      "file": "reels/r3-openbot-team.mp4",
+      "cover": "reels/r3-openbot-team-cover.png",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "durationSeconds": 24,
+      "label": "ریلز",
+      "headline": [
+        "یه تیم ایجنت",
+        "روی لپ‌تاپ خودت استخدام کن"
+      ],
+      "note": "OpenBot · مک، ویندوز، لینوکس · با پلن فعلیت",
+      "sources": [
+        "GitHub",
+        "openbot.run"
+      ],
+      "captions": [
+        "OpenBot یه اپ دسکتاپه · که چند ایجنت رو با هم می‌چرخونه.",
+        "Codex با پلن ChatGPT، · Claude Code با پلن Claude.",
+        "هر ایجنت کار خودش رو داره: · فایل، مرورگر، ایمیل.",
+        "برای استفاده شخصی رایگانه، · برای کار لایسنس تجاری می‌خواد.",
+        "سورسش عمومیه، ولی PolyForm؛ · یعنی متن‌باز به معنی واقعی نه.",
+        "اگه تیم کوچیکی داری، · گرون‌ترین بخشش خود مدل‌هاست."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-24",
+  "slug": "claude-code-file-transfer",
+  "type": "reel",
+  "title": "Claude Code حالا فایل‌ها را مستقیم به اپ‌های کاری می‌فرستد",
+  "cover": "cover.png",
+  "instagram": {
+    "caption": "Claude Code دیگه فقط کد نمی‌نویسه؛ فایل رو برمی‌داره و می‌بره تو اپ‌هایی که بهش وصل کردی.\n\nاز نسخه ۲.۱.۳۵۴ (۲۲ دسامبر) می‌تونی به Claude بگی فایل‌های لوکال رو بفرسته به کانکتورها؛ سقف هر فایل ۴۹۹ مگابایته و قبل از اولین ارسال به هر اپ، ازت اجازه می‌گیره.\n\nمدل پیش‌فرض هم شده Opus 5.6 — با claude update آپدیت کن و یادت باشه «effort» از نو روی medium تنظیم می‌شه.\n\nبرای تیم‌هایی که کارشون بین Notion و Slack و Drive پخشه، این یعنی یه مرحله‌ی دستی کمتر در روز.\n\nذخیره‌ش کن برای تیم بازاریابی و عملیاتت.",
+    "hashtags": [
+      "#کلود_کد",
+      "#هوش_مصنوعی",
+      "#ClaudeCode",
+      "#اتوماسیون",
+      "#بهره_وری",
+      "#ابزار_هوش_مصنوعی",
+      "#novakweb"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Claude Changelog",
+      "url": "https://claude.com/changelog"
+    },
+    {
+      "name": "note.com · Claude Code late December",
+      "url": "https://note.com/honest_walrus257/n/ndba409399093"
+    }
+  ],
+  "videos": [
+    {
+      "id": "r1-claude-code-files",
+      "file": "reels/r1-claude-code-files.mp4",
+      "cover": "reels/r1-claude-code-files-cover.png",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "durationSeconds": 24,
+      "label": "ریلز",
+      "headline": [
+        "دیگه فایل رو دستی آپلود نکن،",
+        "Claude Code خودش می‌فرسته"
+      ],
+      "note": "نسخه ۲.۱.۳۵۴ · سقف هر فایل ۴۹۹ مگابایت",
+      "sources": [
+        "Claude Changelog"
+      ],
+      "captions": [
+        "حالا داخل ترمینال · فقط می‌گی فایل کجا بره.",
+        "Claude Code به اپ‌هات وصل می‌شه: · Notion، Slack، Drive، Figma.",
+        "قبلش اجازه می‌گیره، · یه بار «همیشه اجازه بده» کافیه.",
+        "سقف هر فایل ۴۹۹ مگابایته · فقط توی ترمینال و VS Code کار می‌کنه.",
+        "مدل پیش‌فرض هم شده Opus 5.6، · با claude update آپدیت کن.",
+        "بهترین جا برای تیم‌هایی که · کارشون بین ده تا اپ پخشه."
+      ]
+    }
+  ]
+}

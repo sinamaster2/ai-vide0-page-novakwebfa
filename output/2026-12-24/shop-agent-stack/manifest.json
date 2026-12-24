@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-24",
+  "slug": "shop-agent-stack",
+  "type": "carousel",
+  "title": "سه ایجنت برای فروشگاه آنلاین: برند، تیم فروش، اینفلوئنسر",
+  "cover": "cover.png",
+  "instagram": {
+    "caption": "اگه فروشگاه آنلاین داری، این سه نقش رو می‌تونی همین هفته بسپری:\n\n۱) DFIRST — یه ایجنت مشترک برای تیم بازاریابی که سایتت رو می‌خونه و لوگو و رنگ و لحن برندت رو یاد می‌گیره؛ بعد تبلیغ و پست می‌سازه و به Shopify و Meta Ads وصله. رایگان ۲۰۰ کردیت، تیم ماهی ۹۹ دلار.\n\n۲) Jason AI 2.0 — نه متخصص (تحقیق، کپی، انتشار، گزارش) داخل یک ایجنت، متن‌باز روی گیت‌هاب.\n\n۳) hiCreator — لینک محصول می‌دی، کمپین اینفلوئنسر با قرارداد و بریف امضاشده تحویل می‌گیری.\n\nنکته‌ی مهم: هر سه‌شون به داده‌ی فروشگاهت وصل می‌شن؛ قبل از وصل کردن، دسترسی‌ها رو محدود کن و خروجی‌ها رو هفته‌ای یک‌بار بازبینی کن.\n\nکدوم به کار فروشگاهت می‌آد؟",
+    "hashtags": [
+      "#فروشگاه_آنلاین",
+      "#هوش_مصنوعی",
+      "#AI_Agent",
+      "#بازاریابی_دیجیتال",
+      "#Shopify",
+      "#novakweb"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Product Hunt · DFIRST",
+      "url": "https://www.producthunt.com/leaderboard/weekly/2026/51"
+    },
+    {
+      "name": "Product Hunt · Jason AI 2.0",
+      "url": "https://github.com/HuggerHustle/ai-radar/issues/484"
+    },
+    {
+      "name": "Product Hunt · hiCreator",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/12/3"
+    }
+  ],
+  "videos": [
+    {
+      "id": "c6-shop-agents-s1",
+      "file": "carousels/c6-shop-agents-s1.mp4",
+      "cover": "carousels/c6-shop-agents-s1-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "فروشگاه",
+      "headline": [
+        "ایجنتت برندت رو",
+        "از روی سایت یاد می‌گیره"
+      ],
+      "note": null,
+      "sources": [
+        "Product Hunt"
+      ],
+      "captions": [
+        "DFIRST سایتت رو می‌خونه: · لوگو، رنگ، لحن.",
+        "بعد تبلیغ و پست می‌سازه، · به Shopify و Meta Ads وصله.",
+        "رایگان ۲۰۰ کردیت داره، · تیم ماهی ۹۹ دلار."
+      ]
+    },
+    {
+      "id": "c6-shop-agents-s2",
+      "file": "carousels/c6-shop-agents-s2.mp4",
+      "cover": "carousels/c6-shop-agents-s2-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "فروشگاه",
+      "headline": [
+        "۹ متخصص، یه ایجنت",
+        "برای تیم فروش و بازاریابی"
+      ],
+      "note": null,
+      "sources": [
+        "Product Hunt",
+        "GitHub"
+      ],
+      "captions": [
+        "Jason AI 2.0 یه تیم · چندنفره‌ی ایجنتیه.",
+        "تحقیق، تولید محتوا، فروش؛ · همه توی یه ایجنت.",
+        "سورسش روی گیت‌هابه، · می‌تونی خودت اجراش کنی."
+      ]
+    },
+    {
+      "id": "c6-shop-agents-s3",
+      "file": "carousels/c6-shop-agents-s3.mp4",
+      "cover": "carousels/c6-shop-agents-s3-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "فروشگاه",
+      "headline": [
+        "فقط لینک محصول رو بده به ایجنت",
+        "کمپین اینفلوئنسر بگیر"
+      ],
+      "note": null,
+      "sources": [
+        "Product Hunt"
+      ],
+      "captions": [
+        "hiCreator از همون لینک · کمپین رو می‌سازه.",
+        "اینفلوئنسرها رو وصل می‌کنه · و قرارداد رو می‌بنده.",
+        "برای فروشگاه‌های کوچیک، · جای آژانس رو می‌گیره."
+      ]
+    }
+  ]
+}

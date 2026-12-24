@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-24",
+  "slug": "ai-video-models",
+  "type": "carousel",
+  "title": "سه مدل ویدیویی که این هفته سر و صدا کردن",
+  "cover": "cover.png",
+  "instagram": {
+    "caption": "سه ابزار، سه کار متفاوت — اینو قبل از پرداخت پول بدونی:\n\n۱) PixVerse V7 — روز اول Product Hunt اول شد (۳۸۰ رأی). برای تبلیغ کوتاه و کلیپ محصول، سرعت بالا با کیفیت قابل‌پخش.\n\n۲) Agent Max از Animaker — یه پاورپوینت یا PDF یا ویس می‌دی، ویدیو تحویل می‌گیری. دو حالت: انیمیشن دو‌بعدی قابل‌ویرایش، یا فوتیج واقع‌گرایانه. برند کیت رو ثابت نگه می‌داره.\n\n۳) Seedance 2.5 از ByteDance — تا ۳۰ ثانیه، با صدا در همون یک بار تولید. از CapCut و Dreamina و Runway هم در دسترسه.\n\nقاعده‌ی ساده: برای «تبلیغ محصول» برو سراغ اولی، برای «توضیح یک مفهوم» دومی، و برای «تیزر با صدا» سومی.\n\nاسلایدها رو ذخیره کن.",
+    "hashtags": [
+      "#تولید_ویدیو_با_هوش_مصنوعی",
+      "#PixVerse",
+      "#Seedance",
+      "#هوش_مصنوعی",
+      "#تبلیغات",
+      "#AI_Video",
+      "#novakweb"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Product Hunt · PixVerse V7",
+      "url": "https://www.producthunt.com/leaderboard/weekly/2026/51"
+    },
+    {
+      "name": "Product Hunt · Agent Max",
+      "url": "https://www.producthunt.com/leaderboard/daily/2026/12/15"
+    },
+    {
+      "name": "ByteDance · Seedance 2.5",
+      "url": "https://fliki.ai/blog/best-ai-animation-generators"
+    }
+  ],
+  "videos": [
+    {
+      "id": "c5-video-models-s1",
+      "file": "carousels/c5-video-models-s1.mp4",
+      "cover": "carousels/c5-video-models-s1-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "تولید ویدیو",
+      "headline": [
+        "PixVerse V7، رتبه یک",
+        "سرعت و دقت، هر دو توی یه ابزار"
+      ],
+      "note": null,
+      "sources": [
+        "Product Hunt"
+      ],
+      "captions": [
+        "توی Product Hunt، · همون روز اول اول شد.",
+        "پرامپت رو دقیق می‌فهمه، · خروجی آماده‌ی پخش می‌ده.",
+        "برای تبلیغ کوتاه · و کلیپ محصول عالیه."
+      ]
+    },
+    {
+      "id": "c5-video-models-s2",
+      "file": "carousels/c5-video-models-s2.mp4",
+      "cover": "carousels/c5-video-models-s2-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "تولید ویدیو",
+      "headline": [
+        "پاورپوینت یا PDF بده به ایجنت",
+        "ویدیو تحویل بگیر"
+      ],
+      "note": null,
+      "sources": [
+        "Product Hunt"
+      ],
+      "captions": [
+        "Agent Max از Animaker، · اسلاید و صدا رو می‌خونه.",
+        "دو حالت داره: انیمیشن · یا فوتیج واقع‌گرایانه.",
+        "هر صحنه رو با چت اصلاح می‌کنی، · برند هم ثابت می‌مونه."
+      ]
+    },
+    {
+      "id": "c5-video-models-s3",
+      "file": "carousels/c5-video-models-s3.mp4",
+      "cover": "carousels/c5-video-models-s3-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "تولید ویدیو",
+      "headline": [
+        "۳۰ ثانیه ویدیو",
+        "با صدا، توی همون یه بار"
+      ],
+      "note": null,
+      "sources": [
+        "ByteDance"
+      ],
+      "captions": [
+        "Seedance 2.5 صدا رو · هم‌زمان باهاش می‌سازه.",
+        "از CapCut و Dreamina · و Runway در دسترسه.",
+        "برای ریلز و تیزر، · صداگذاری جدا لازم نیست."
+      ]
+    }
+  ]
+}

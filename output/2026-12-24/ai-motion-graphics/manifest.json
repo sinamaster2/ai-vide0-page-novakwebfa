@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-24",
+  "slug": "ai-motion-graphics",
+  "type": "carousel",
+  "title": "سه راه برای موشن گرافیک با هوش مصنوعی (بدون نرم‌افزار سنگین)",
+  "cover": "cover.png",
+  "instagram": {
+    "caption": "موشن گرافیک دیگه سمت «کسی که بلد باشه After Effects» نیست؛ سه مسیر تازه:\n\n۱) Krea Motion — صحنه رو با کد می‌سازه، نه با مدل ویدیو. یعنی هر عدد و کلمه‌ای رو جدا می‌تونی عوض کنی و خروجی «drift» نمی‌گیره. MCP هم داره، پس از داخل Claude هم می‌شه صدا‌ش زد.\n\n۲) Claude Motion — گزارش فصلی رو می‌دی، می‌گه ۳۰ ثانیه توضیح بده؛ خروجی MP4. فعلاً بتا برای Team و Enterprise.\n\n۳) Motion Skills — ده مهارت آماده که وسط Claude Code نصب می‌شن؛ از چارت متحرک تا ویدیوی لانچ با Remotion، بدون API key.\n\nبرای تیم محتوا، ترکیب این سه تا یعنی: استوری‌بورد با ایجنت، اجرا با کد، خروجی آماده‌ی اینستاگرام.\n\nکدومش رو امتحان می‌کنی؟",
+    "hashtags": [
+      "#موشن_گرافیک",
+      "#هوش_مصنوعی",
+      "#Krea",
+      "#Claude",
+      "#تولید_محتوا",
+      "#MotionDesign",
+      "#novakweb"
+    ]
+  },
+  "sources": [
+    {
+      "name": "AlphaSignal · Krea Motion",
+      "url": "https://alphasignal.ai/news/krea-motion-lets-ai-agents-build-browser-animations-from-code"
+    },
+    {
+      "name": "Anthropic · Claude Motion",
+      "url": "https://fliki.ai/blog/best-ai-animation-generators"
+    },
+    {
+      "name": "GitHub · iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills"
+    }
+  ],
+  "videos": [
+    {
+      "id": "c4-ai-motion-s1",
+      "file": "carousels/c4-ai-motion-s1.mp4",
+      "cover": "carousels/c4-ai-motion-s1-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "موشن گرافیک",
+      "headline": [
+        "Krea Motion با کد می‌سازه",
+        "انیمیشن و چارت متحرک، نه ویدیو"
+      ],
+      "note": null,
+      "sources": [
+        "AlphaSignal"
+      ],
+      "captions": [
+        "پرامپت می‌دی، صحنه رو · با کد می‌سازه.",
+        "یعنی هر عدد و کلمه رو · جدا می‌تونی عوض کنی.",
+        "MCP هم داره؛ از داخل Claude · هم می‌تونی انیمیشن بسازی."
+      ]
+    },
+    {
+      "id": "c4-ai-motion-s2",
+      "file": "carousels/c4-ai-motion-s2.mp4",
+      "cover": "carousels/c4-ai-motion-s2-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "موشن گرافیک",
+      "headline": [
+        "Claude هم موشن می‌سازه",
+        "داخل چت، بدون نرم‌افزار جدا"
+      ],
+      "note": null,
+      "sources": [
+        "Anthropic"
+      ],
+      "captions": [
+        "گزارش فصلی رو بده بهش، · می‌گی ۳۰ ثانیه توضیح بده.",
+        "متن، چارت و شکل رو · با کد انیمیت می‌کنه.",
+        "خروجی MP4 می‌گیری. · فعلاً بتا برای Team و Enterprise."
+      ]
+    },
+    {
+      "id": "c4-ai-motion-s3",
+      "file": "carousels/c4-ai-motion-s3.mp4",
+      "cover": "carousels/c4-ai-motion-s3-cover.png",
+      "width": 1080,
+      "height": 1350,
+      "fps": 30,
+      "durationSeconds": 14,
+      "label": "موشن گرافیک",
+      "headline": [
+        "۱۰ مهارت برای ایجنتت",
+        "از چارت متحرک تا ویدیوی لانچ"
+      ],
+      "note": null,
+      "sources": [
+        "GitHub",
+        "iArt"
+      ],
+      "captions": [
+        "با یه دستور نصب می‌شن، · داخل Claude Code.",
+        "خروجی Remotion و MP4 می‌ده، · بدون API هم کار می‌کنه.",
+        "برای ویدیوی لانچ، · فقط README پروژه رو بده."
+      ]
+    }
+  ]
+}
