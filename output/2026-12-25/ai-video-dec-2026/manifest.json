@@ -1,0 +1,324 @@
+{
+  "schema_version": 2,
+  "package": {
+    "topic_slug": "ai-video-dec-2026",
+    "topic": "ویدیوی AI و ابزارهای کاربردی در دی ۱۴۰۴؛ از Veo تا Kling 4.5",
+    "topic_en": "AI video tools and everyday AI trends — December 2026",
+    "date": "2026-12-25",
+    "handle": "novakweb.fa",
+    "content_lane": "news_trends",
+    "review_required": false,
+    "languages": [
+      "fa"
+    ],
+    "audience": "non-technical: content creators, business managers, online store owners (not developers)",
+    "verticals": [
+      "AI Video / Motion",
+      "General AI trend",
+      "Claude Code / Agents (scanned)",
+      "OpenBot (scanned)"
+    ]
+  },
+  "daily_research": {
+    "scan_date": "2026-12-25",
+    "windows": "trailing ~48h (Dec 23–25, 2026) + earlier official releases used as context",
+    "method": "Web research across X, Reddit, Product Hunt, official product pages, developer blogs and AI news roundups. Official sources are prioritized; older discussions are labeled as background rather than presented as new daily news.",
+    "sources_scanned": {
+      "x_twitter": [
+        {
+          "url": "https://x.com/Kling_ai/status/2132628290359742484",
+          "date": "2026-12-15",
+          "finding": "Official Kling AI demo for Kling 4.5 Preview; up to 45 seconds in one generation with sound."
+        },
+        {
+          "url": "https://x.com/0penBot/status/2133578266573447256",
+          "date": "2026-12-17",
+          "finding": "Official OpenBot launch post with a video demo; AI coworkers workspace."
+        },
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2011121716336984151",
+          "date": "2026-01-13",
+          "finding": "Earlier Veo 3.1 Ingredients to Video update; retained as product context, not a December release."
+        },
+        {
+          "url": "https://x.com/GoogleDeepMind/status/1978491999029219364",
+          "date": "2025-10-15",
+          "finding": "Earlier Veo 3.1 launch thread; background context."
+        }
+      ],
+      "reddit": [
+        {
+          "url": "https://www.reddit.com/r/artificial/comments/1t78zcm/whats_the_best_ai_video_generator_for_long_videos/",
+          "date": "2026-05-08",
+          "finding": "Discussion about long-form AI video, shot chaining and consistency; background only, outside the 48-hour window."
+        },
+        {
+          "url": "https://www.reddit.com/r/artificial/comments/1u52vd9/what_are_the_most_popular_ai_video_generators/",
+          "date": "2026-06-13",
+          "finding": "Creator discussion comparing Runway, Kling, Veo and other tools; background only."
+        }
+      ],
+      "product_hunt": [
+        {
+          "url": "https://www.producthunt.com/products/openbot-3",
+          "date": "2026-10-06",
+          "finding": "OpenBot AI teammates workspace; scanned on 2026-12-25 for the AI Agents focus. This Product Hunt listing is distinct from the robotics OpenBot project."
+        },
+        {
+          "url": "https://www.producthunt.com/products/heygen",
+          "date": "2026-12-19",
+          "finding": "HeyGen launch with agent-assisted video creation; scanned as an adjacent agents/video trend."
+        },
+        {
+          "url": "https://www.producthunt.com/products/kling-ai-4",
+          "date": null,
+          "finding": "Kling product page used only as background for the AI video comparison; no launch-date claim is made from this page."
+        }
+      ],
+      "newsletters_and_press": [
+        {
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+          "date": "2026-12-21",
+          "finding": "Claude Opus 5.6 and Sonnet 5.6 generally available; relevant to Claude Code but developer-oriented."
+        },
+        {
+          "url": "https://code.claude.com/docs/en/changelog",
+          "date": "2026-12-24",
+          "finding": "Claude Code release notes, including MCP skills generally available in 2.1.353 and new model defaults in 2.1.354."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+          "date": "2026-11-05",
+          "finding": "Gemini Omni 1.2 Flash: 15-second native video, conversational editing and lower pricing; current context for AI video."
+        },
+        {
+          "url": "https://kling.ai/feature/kling-4-5-preview",
+          "date": "2026-12",
+          "finding": "Official Kling 4.5 Preview feature page: 3–45 seconds, draft mode and audio."
+        },
+        {
+          "url": "https://runway.com/changelog",
+          "date": "2026-12-16",
+          "finding": "Runway product updates and current model ecosystem; Gen-4.5 remains a useful demo reference."
+        },
+        {
+          "url": "https://www.zapier.com/blog/best-ai-video-generator/",
+          "date": null,
+          "finding": "AI video generator roundup scanned on 2026-12-25; used for trend scanning, not as a substitute for official product documentation."
+        }
+      ]
+    },
+    "trends_identified": [
+      {
+        "trend": "AI video is moving toward longer, more assisted production workflows",
+        "why": "Longer clips, native audio, draft modes and conversational editing make short-form content easier for creators and small businesses.",
+        "chosen_for_package": true
+      },
+      {
+        "trend": "Kling 4.5 Preview raises the single-generation limit to 45 seconds",
+        "why": "A concrete, current December update with an official demo suitable for a non-technical audience.",
+        "chosen_for_package": true,
+        "composition_id": "av-kling"
+      },
+      {
+        "trend": "Runway Gen-4.5 remains a useful camera/consistency reference",
+        "why": "Official public demo footage is available and the benefits are easy to explain without developer jargon.",
+        "chosen_for_package": true,
+        "composition_id": "av-runway"
+      },
+      {
+        "trend": "Gemini Omni 1.2 Flash adds conversational video editing",
+        "why": "Important current AI-video trend, but not forced into this four-slide bundle; keep for a focused follow-up.",
+        "chosen_for_package": false
+      },
+      {
+        "trend": "Claude Opus 5.6 / Sonnet 5.6 and Claude Code defaults",
+        "why": "Verified December release, but primarily developer-facing; parked for the non-technical audience.",
+        "chosen_for_package": false
+      },
+      {
+        "trend": "OpenBot and agent teams",
+        "why": "Scanned on Product Hunt and X; relevant to AI Agents, but this four-slide bundle reserves its slots for demo-rich AI-video tools. A follow-up can cover it directly.",
+        "chosen_for_package": false
+      }
+    ],
+    "selection_rationale": "The bundle prioritizes concrete AI-video demos that are understandable to creators, managers and store owners. Claude Code, Gemini Omni and OpenBot are recorded in the research log; they are not presented as if they were selected slides."
+  },
+  "media_policy": {
+    "rule": "هر ویدیوی خبری باید حتماً فایل ویدیوی دموی واقعی از منبع (X، یوتیوب یا سایت رسمی ابزار) داشته باشد و داخل قاب Remotion قرار بگیرد؛ ساخت ویدیوی انیمیشنی خالی بدون فوتیج واقعی منبع ممنوع است.",
+    "enforced": true,
+    "mechanism": "Every NewsCard slide (clips/<id>.mp4) and the Reel (reels/<id>.mp4) uses OffthreadVideo with a local real-source file. There is no animation-only fallback; a missing clip fails the render instead of producing a fake news video.",
+    "footage_status": "pending_fetch",
+    "fetch_script": "fetch-clips.sh",
+    "note": "This stage intentionally contains components and JSON only. The sandbox cannot download the binary source videos, so the MP4s are not committed. The source URLs were checked and the previous private Veo URL was replaced with a public Google DeepMind demo. The package is not publish-ready until fetch-clips.sh succeeds.",
+    "status": "draft_pending_real_footage",
+    "publish_ready": false,
+    "source_urls_verified_public": true,
+    "required_before_publish": [
+      "Run ./fetch-clips.sh on a machine with internet, yt-dlp and ffmpeg.",
+      "Verify that every public/clips/<id>.mp4 and public/reels/<id>.mp4 is a non-empty real source demo.",
+      "Only then render and publish; do not substitute synthetic animation."
+    ]
+  },
+  "deliverables": {
+    "slide_post": {
+      "format": "carousel (1080x1350)",
+      "count": 4,
+      "composition_ids": [
+        "av-cover",
+        "av-veo",
+        "av-kling",
+        "av-runway"
+      ],
+      "render_dir": "carousels/"
+    },
+    "reel": {
+      "format": "reel (1080x1920)",
+      "composition_id": "reel-av-reel-veo",
+      "render_dir": "reels/"
+    }
+  },
+  "items": [
+    {
+      "file": "carousels/av-cover.mp4",
+      "category": "carousel",
+      "composition_id": "av-cover",
+      "clip_file": "public/clips/av-cover.mp4",
+      "topic": "معرفی پک آخر ماه ویدیوی AI",
+      "source": "YouTube / Google DeepMind",
+      "source_url": "https://www.youtube.com/watch?v=8Uf6OO-XG00",
+      "start_seconds": 0,
+      "duration_seconds": 30,
+      "footage_status": "pending_fetch",
+      "headline": [
+        "بدون دوربین و عوامل،",
+        "تبلیغت رو خودش می‌سازه"
+      ],
+      "description_for_caption": "اسلاید کاور: یه نگاه کلی به این‌که ابزارهای ویدیوی AI این ماه چطوری کار تولید تبلیغ و محتوا رو برای بیزنس‌ها راحت کردن. فوتیج از دموی رسمی Veo 3.1 گوگل.",
+      "caption_lines_fa": [
+        "ویدیوی AI این ماه چه خبره؟",
+        "سه تا ابزار محبوب و دموهای قابل‌دیدن",
+        "همش با هوش مصنوعی، بدون ستاپ سنگین",
+        "اولی رو ببین: Veo 3.1"
+      ],
+      "source_verified_public": true
+    },
+    {
+      "file": "carousels/av-veo.mp4",
+      "category": "carousel",
+      "composition_id": "av-veo",
+      "clip_file": "public/clips/av-veo.mp4",
+      "topic": "Google Veo 3.1 — ویدیو با صدای واقعی",
+      "source": "YouTube / Google DeepMind",
+      "source_url": "https://www.youtube.com/watch?v=8Uf6OO-XG00",
+      "start_seconds": 8,
+      "duration_seconds": 30,
+      "footage_status": "pending_fetch",
+      "headline": [
+        "ویدیو با صدای واقعی،",
+        "از دیالوگ تا افکت"
+      ],
+      "description_for_caption": "Veo 3.1 گوگل تصویر و صدا رو با هم می‌سازه: دیالوگ، صدای محیط و افکت همه تو یه کلیپ. مناسب برای تبلیغ محصول بدون فیلمبرداری.",
+      "caption_lines_fa": [
+        "Veo 3.1 گوگل تصویر و صدا رو با هم می‌سازه",
+        "دیالوگ، صدای محیط، افکت — همه تو یه کلیپ",
+        "محصولت رو بده، تبلیغش رو تحویل بگیر",
+        "حتی متن رو می‌فهمه و مثل کارگردون راهنمایی‌ش کن"
+      ],
+      "source_verified_public": true
+    },
+    {
+      "file": "carousels/av-kling.mp4",
+      "category": "carousel",
+      "composition_id": "av-kling",
+      "clip_file": "public/clips/av-kling.mp4",
+      "topic": "Kling 4.5 Preview — تا ۴۵ ثانیه در یک کلیپ",
+      "source": "X / @Kling_ai · kling.ai",
+      "source_url": "https://x.com/Kling_ai/status/2132628290359742484",
+      "start_seconds": 0,
+      "duration_seconds": 30,
+      "footage_status": "pending_fetch",
+      "headline": [
+        "تا ۴۵ ثانیه در یک کلیپ،",
+        "با صدا و حرکت روان"
+      ],
+      "description_for_caption": "Kling 4.5 Preview از کوایشو تا ۴۵ ثانیه ویدیو در یک کلیپ می‌سازه. نسخهٔ آزمایشی است و امکان پیش‌نمایش سبک‌تر قبل از خروجی نهایی هم دارد.",
+      "caption_lines_fa": [
+        "Kling 4.5 Preview از کوایشو معرفی شد",
+        "تا ۴۵ ثانیه ویدیو در یک کلیپ",
+        "پیش‌نمایش سبک‌تر قبل از خروجی نهایی",
+        "برای تبلیغ و داستان کوتاه کاربردی"
+      ],
+      "source_verified_public": true
+    },
+    {
+      "file": "carousels/av-runway.mp4",
+      "category": "carousel",
+      "composition_id": "av-runway",
+      "clip_file": "public/clips/av-runway.mp4",
+      "topic": "Runway Gen-4.5 — کنترل دوربین مثل فیلمبردار",
+      "source": "YouTube / Runway",
+      "source_url": "https://www.youtube.com/watch?v=ei2PsDpPbB4",
+      "start_seconds": 0,
+      "duration_seconds": 30,
+      "footage_status": "pending_fetch",
+      "headline": [
+        "دوربین دست توئه،",
+        "انگار فیلمبردار داری"
+      ],
+      "description_for_caption": "Runway Gen-4.5 بهترین کنترل دوربین رو داره: پن، زوم و حرکت رو تو پرامپت می‌گی. ثبات چهره و لباس بین چند شات حفظ می‌شه. پایان‌بندی با سوال تعاملی.",
+      "caption_lines_fa": [
+        "Runway Gen-4.5 بهترینِ کنترل دوربینه",
+        "پن، زوم، حرکت دوربین—همه رو تو پرامپت می‌گی",
+        "ثبات چهره و لباس بین چند شات حفظ می‌شه",
+        "کدوم برای کسب‌وکار تو؟ زیر پست بنویس 👇"
+      ],
+      "source_verified_public": true
+    },
+    {
+      "file": "reels/av-reel-veo.mp4",
+      "category": "reel",
+      "composition_id": "reel-av-reel-veo",
+      "clip_file": "public/reels/av-reel-veo.mp4",
+      "topic": "Google Veo 3.1 — ویدیویی که انگار با دوربینه",
+      "source": "YouTube / Google DeepMind",
+      "source_url": "https://www.youtube.com/watch?v=8Uf6OO-XG00",
+      "start_seconds": 0,
+      "duration_seconds": 30,
+      "footage_status": "pending_fetch",
+      "headline": [
+        "یه ویدیو ساختی",
+        "که انگار با دوربینه"
+      ],
+      "description_for_caption": "ریلز تک‌محور روی Veo 3.1: ویدیویی که تصویر و صدای واقعی رو با هم داره و تبلیغ محصول رو بدون عوامل می‌سازه. فوتیج از دموی رسمی گوگل.",
+      "caption_lines_fa": [
+        "یه ویدیو ساختی که انگار با دوربین فیلمبرداری شده",
+        "تصویر و صدا با هم، از دیالوگ تا افکت محیط",
+        "محصولت رو بده بهش، تبلیغش رو خودش می‌سازه",
+        "بدون عوامل، بدون ستاپ سنگین",
+        "برای ریلز و شورتس، همه‌ش توی گوگل است",
+        "اسمش چیه؟ Veo 3.1"
+      ],
+      "source_verified_public": true
+    }
+  ],
+  "suggested_instagram_captions": {
+    "carousel": "ویدیوی AI این ماه چه خبره؟ 🤖\nسه تا ابزار محبوب که کارِ تولیدکننده‌ها و صاحبان فروشگاه رو راحت‌تر کرده — بدون دوربین، بدون عوامل، فقط با یه متن:\n\n۱) Veo 3.1 (گوگل): تصویر و صدا با هم، از دیالوگ تا افکت 🎬\n۲) Kling 4.5 Preview (کوایشو): تا ۴۵ ثانیه در یک کلیپ 🏃\n۳) Runway Gen-4.5: کنترل دوربین مثل فیلمبردار حرفه‌ای 🎥\n\nکدوم برای کسب‌وکار تو بهتره؟ زیر پست بنویس 👇\n\n#هوش_مصنوعی #ویدیو_ای #تولید_محتوا #فروشگاه_اینترنتی #بازاریابی_دیجیتال #ایجنت_هوشمند",
+    "reel": "یه ویدیو ساختی که انگار با دوربین فیلمبرداری شده 🎬✨\n\nVeo 3.1 گوگل تصویر و صدای واقعی رو با هم می‌سازه — دیالوگ، صدای محیط، افکت… همه تو یه کلیپ. محصولت رو بده بهش، تبلیغش رو خودش می‌سازه. بدون عوامل، بدون ستاپ سنگین.\n\nبرای ریلز و شورتس، همه‌ش توی گوگل است. اسمش چیه؟ Veo 3.1 👀\n\nکدوم ابزار رو اول امتحان می‌کنی؟ یه کامنت بگو 💬\n\n#هوش_مصنوعی #ویدیو_ای #تبلیغات #محتوای_ویدیویی #novakweb"
+  },
+  "render_notes": {
+    "fonts": "public/fonts/ contains Edameh (display) + IRANSansX (body). Required for typography rules.",
+    "steps": [
+      "1) ./fetch-clips.sh  (downloads the verified real source footage via yt-dlp + ffmpeg)",
+      "2) npm install",
+      "3) npx remotion studio src/index.ts   (preview)",
+      "4) npx remotion render src/index.ts reel-av-reel-veo reels/av-reel-veo.mp4",
+      "5) for each slide: npx remotion render src/index.ts <id> carousels/<id>.mp4   (1080x1350)"
+    ],
+    "frame_zero_cover": "frame=0 is a static, fully-composed cover (no entrance animation) so Instagram can grab it as the thumbnail.",
+    "typography": "Titles: Edameh. Body: IRANSansX. Keyword highlight = blue #0057FF box + yellow #FFD400 text (see ui/Highlight.tsx). Title visible only first 3s (titleUntil:90 @30fps) then typed subtitles begin.",
+    "source_footage_required": true,
+    "publish_ready": false,
+    "output_note": "Rendered MP4s go to reels/ and carousels/, never over public/clips or public/reels source footage."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "novakweb-ai-video-dec-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "News & Trends package for @novakweb.fa — AI video tools and everyday AI trends (Dec 2026). Self-contained Remotion studio.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts reel-av-reel-veo reels/av-reel-veo.mp4",
+    "render:slides": "remotion render src/index.ts av-cover carousels/av-cover.mp4 && remotion render src/index.ts av-veo carousels/av-veo.mp4 && remotion render src/index.ts av-kling carousels/av-kling.mp4 && remotion render src/index.ts av-runway carousels/av-runway.mp4",
+    "fetch-clips": "bash fetch-clips.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}
